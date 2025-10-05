@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 My To-Do List</h1>
+
+    <!-- List Selector -->
+    <div class="list-selector">
+      <input type="text" id="list-name" placeholder="Add new list..." />
+      <button id="add-list-btn">Add List</button>
+      <select id="list-dropdown"></select>
+    </div>
+
+    <!-- Task Input -->
+    <div class="task-input">
+      <input type="text" id="task-input" placeholder="Enter your task..." />
+      <input type="datetime-local" id="task-date" />
+      <button id="add-task-btn">Add Task</button>
+    </div>
+
+    <!-- Search + Filter + Sort -->
+    <div class="search-filter">
+      <input type="text" id="search-input" placeholder="Search tasks..." />
+      <select id="filter-dropdown">
+        <option value="all">All</option>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+      </select>
+      <select id="sort-dropdown">
+        <option value="none">Sort by Due Date</option>
+        <option value="asc">Oldest → Newest</option>
+        <option value="desc">Newest → Oldest</option>
+      </select>
+    </div>
+
+    <!-- Clear Completed -->
+    <div class="clear-section">
+      <button id="clear-completed-btn">Clear Completed Tasks</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

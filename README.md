@@ -24,10 +24,6 @@ Challenge a friend in this two-player version of Tic-Tac-Toe. Built for shared f
 - Turn-based logic with clear indicators
 - Minimalist design for quick play
 
-**Features:**
-- Form-based user input
-- Dynamic data rendering
-- Stylish and user-friendly interface
 
 ## 📌 How to Run
 
